@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "1097239148593",
+    "project_id": "debct-85d4e",
+    "storage_bucket": "debct-85d4e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1097239148593:android:46ba72589a8e80a3bebd10",
+        "android_client_info": {
+          "package_name": "com.co.appname"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBi9b3KjIzybXB-87GJNoNRm4WTgIdJPYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1097239148593:android:05398d0b36f8c542bebd10",
+        "android_client_info": {
+          "package_name": "com.example.debct"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBi9b3KjIzybXB-87GJNoNRm4WTgIdJPYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1097239148593:android:883bf1efa8346043bebd10",
+        "android_client_info": {
+          "package_name": "com.example.fitnessroutine"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBi9b3KjIzybXB-87GJNoNRm4WTgIdJPYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1097239148593:android:c77782f85e477dfabebd10",
+        "android_client_info": {
+          "package_name": "com.example.flutter_integeration"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBi9b3KjIzybXB-87GJNoNRm4WTgIdJPYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1097239148593:android:71046277a3aea38abebd10",
+        "android_client_info": {
+          "package_name": "com.example.quizapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBi9b3KjIzybXB-87GJNoNRm4WTgIdJPYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
